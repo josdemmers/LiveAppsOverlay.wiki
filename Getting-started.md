@@ -9,7 +9,7 @@
 
 ![Usage-1](https://github.com/josdemmers/LiveAppsOverlay/blob/master/readme/readme-001.png)
 
-First select the app you want as overlay and click to the + button to add it to your favorites.
+First select the app you want as overlay and click the + button to add it to your favorites.
 
 ![Usage-2](https://github.com/josdemmers/LiveAppsOverlay/blob/master/readme/readme-002.png)
 
@@ -26,4 +26,4 @@ With `Region Mode` enabled the thumbnail will show guide lines to create a regio
 
 ![Usage-5](https://github.com/josdemmers/LiveAppsOverlay/blob/master/readme/readme-005.png)
 
-When done you can use the config window to turn off edit mode. This makes the thumbnail click-through so it not interferes with other applications. You can also configure a hotkey to toggle edit mode on/off.
+When done you can use the config window to turn off edit mode. This makes the thumbnail click-through so it does not interfere with other applications. You can also configure a hotkey to toggle edit mode on/off.
